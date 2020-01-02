@@ -54,6 +54,8 @@
   * Explicit
 
 ### References
-* Automatic Driver Manager: Wriver Manager: https://github.com/bonigarcia/webdrivermanager
+* Automatic Driver Manager: Driver Manager: https://github.com/bonigarcia/webdrivermanager
+* Selenium+TestNG+Gradle+Eclipse: https://youtu.be/FUlKLuBsQug
+* Selenium+TestNG+Gradle+IntelliJ: https://youtu.be/dKgmZRSkldw
 
 
