@@ -45,6 +45,10 @@
      * Chrompath
   *  different ways to manage locators
   *  best practices
+### Web Driver Methods
+  * Navigation Methods
+  * Browser Methods
+  * WebElement Methods
 #### Frameworks
   *  Data Driven
   *  Keyword Driven
