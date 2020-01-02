@@ -67,5 +67,5 @@
 * Selenium+TestNG+Gradle+Eclipse: https://youtu.be/FUlKLuBsQug
 * Selenium+TestNG+Gradle+IntelliJ: https://youtu.be/dKgmZRSkldw
 * https://github.com/PranathiB/SeleniumPOP
-
+* https://github.com/Nordstrom/Selenium-Foundation
 
