@@ -40,6 +40,9 @@
   *  xpath
   *  csslocator
   *  tools and utilities that helps to find locators
+     * Dev Tools --> Browser Inspector
+     * XPath, FireBug & FirePath
+     * Chrompath
   *  different ways to manage locators
   *  best practices
 #### Frameworks
@@ -48,6 +51,8 @@
   *  Modular 
   *  Hybrid
   *  Page Object Model
+  * Framework Design Principles
+
 ### Selenium Exceptions and Reasons
 ### Web Driver waits
   * Implicit
