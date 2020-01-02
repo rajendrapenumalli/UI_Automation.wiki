@@ -56,11 +56,11 @@
   *  Hybrid
   *  Page Object Model
   * Framework Design Principles
-
 ### Selenium Exceptions and Reasons
 ### Web Driver waits
   * Implicit
   * Explicit
+### Factors Affecting Test Execution Speed 
 
 ### References
 * Automatic Driver Manager: Driver Manager: https://github.com/bonigarcia/webdrivermanager
