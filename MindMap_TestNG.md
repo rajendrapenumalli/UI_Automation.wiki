@@ -1,1 +1,1 @@
-### MindMap_TestNG
+![](https://github.com/rajendrapenumalli/SeleniumSnippets/blob/master/newtestng.png)### MindMap_TestNG
