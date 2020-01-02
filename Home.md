@@ -26,8 +26,13 @@
         *  Upload
         *  Download
         *  Handling Web Table
-#### Web Element Locators
+#### Web Element Locators and Strategies
   *  id
   *  name
   *  xpath
   *  csslocator
+  *  tools and utilities that helps to find locators
+  *  different ways to manage locators
+  *  best practices
+
+
