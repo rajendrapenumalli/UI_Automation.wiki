@@ -1,3 +1,11 @@
+### Java Knowledge
+### Java IDE 
+  * Project Management
+  * Productive usage tips
+  * Short Cuts
+### Selenium Web Driver Java Doc
+  * Class
+  * Interface
 ### Elements in Web Applications:
   *  Web Page
      *  Page Title
@@ -34,5 +42,17 @@
   *  tools and utilities that helps to find locators
   *  different ways to manage locators
   *  best practices
+#### Frameworks
+  *  Data Driven
+  *  Keyword Driven
+  *  Modular 
+  *  Hybrid
+  *  Page Object Model
+### Selenium Exceptions and Reasons
+### Web Driver waits
+  * Implicit
+  * Explicit
+
+
 
 
