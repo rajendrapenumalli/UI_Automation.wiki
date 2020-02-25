@@ -20,7 +20,7 @@
 * Java(JDK 1.8)
 * Selenium Java Bindings 
 * Eclipse IDE to run the scripts
-* Browser Drivers(Chrome, Firefox)
+* Browser Drivers(Chrome, Firefox) | Can be optimized using driver manager
 * TestNG |Junit
 
 
