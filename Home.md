@@ -57,6 +57,14 @@
   *  Page Object Model
   * Framework Design Principles
 ### Selenium Exceptions and Reasons
+    * NoSuchElementException.
+    * NoSuchWindowException.
+    * NoSuchFrameException.
+    * NoAlertPresentException.
+    * InvalidSelectorException.
+    * ElementNotVisibleException.
+    * ElementNotSelectableException.
+    * TimeoutException.
 ### Web Driver waits
   * Implicit
   * Explicit
