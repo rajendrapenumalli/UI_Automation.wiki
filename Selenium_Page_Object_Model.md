@@ -9,6 +9,9 @@
 ### Advantages:
 * Easy to maintain code (when locator changes or when method changes)
 * Clean Code
+* Duplication of Code
+* Less Time Consumption
+
 
 ### Important
 * A Page Object Model is a class which contains:
@@ -20,9 +23,25 @@
 * Java(JDK 1.8)
 * Selenium Java Bindings 
 * Eclipse IDE to run the scripts
+  * Goin Confidence on Eclipse Uage
 * Browser Drivers(Chrome, Firefox) | Can be optimized using driver manager
 * TestNG |Junit
 
+### Other Important Considerations
+  * Identifying stable locators
+  * Assertions
+    * Hard Assertions
+    * Soft assertions
+  * Grouping Test cases into Sanity,Regression,Monitoring
+  * Selecting Test Cases From a Suite
+  * Parameterize tests via data provider
+  * Implicit and explicit waits
+  * Report generation
+  * Running in headless mode to help CI mode
+  * Making Configurable to run testsuites across multiple environments
+
+### Page factory
+* Page Factory is an inbuilt Page Object Model concept for Selenium WebDriver but it is very optimized. Here, you follow the concept of separation of Page Object Repository and Test Methods.
 
 References:
 * https://medium.com/edureka/page-object-model-in-selenium-bc4d7c8c4203
