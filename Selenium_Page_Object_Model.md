@@ -34,11 +34,12 @@
     * Soft assertions
   * Grouping Test cases into Sanity,Regression,Monitoring
   * Selecting Test Cases From a Suite
-  * Parameterize tests via data provider
+  * managing input data /Parameterize tests via data provider
+    *  Making Configurable to run testsuites across multiple environments
   * Implicit and explicit waits
   * Report generation
   * Running in headless mode to help CI mode
-  * Making Configurable to run testsuites across multiple environments
+
 
 ### Page factory
 * Page Factory is an inbuilt Page Object Model concept for Selenium WebDriver but it is very optimized. Here, you follow the concept of separation of Page Object Repository and Test Methods.
