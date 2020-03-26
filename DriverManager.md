@@ -1,5 +1,9 @@
 ### DriverManager
 
+### Dependency Management
+compile("io.github.bonigarcia:webdrivermanager:3.8.1")
+
+
 ### Working With Chrome
 ```
 package com.mycmp.appname;
