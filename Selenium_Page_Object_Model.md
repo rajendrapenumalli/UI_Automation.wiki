@@ -44,6 +44,11 @@
 ### Page factory
 * Page Factory is an inbuilt Page Object Model concept for Selenium WebDriver but it is very optimized. Here, you follow the concept of separation of Page Object Repository and Test Methods.
 
+
+
+### Chrome Extensions for Locator Identification
+* ChroPath 6.0 
+
 References:
 * https://medium.com/edureka/page-object-model-in-selenium-bc4d7c8c4203
 * https://www.toptal.com/selenium/test-automation-in-selenium-using-page-object-model-and-page-factory
