@@ -46,4 +46,5 @@
 
 References:
 * https://medium.com/edureka/page-object-model-in-selenium-bc4d7c8c4203
+* https://www.toptal.com/selenium/test-automation-in-selenium-using-page-object-model-and-page-factory
 
