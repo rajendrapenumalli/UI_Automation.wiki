@@ -1,16 +1,15 @@
 ### Best Practices In UI Automation
 * Leverage API Testing to cut functional testing setup overhead
-* Use Page Object Model
+* Use Page Object Model: Separate Page Objets Classes and  Tests
 * Parallel Test Execution
 * Avoid Repeating Same Steps
 * Generate Unique Data On the Fly
+* Separate static data of each environment and make it parametrized 
 * Use build tool like Maven/Gradle to build automation code
 * Use Containers (Test Containers)
 * Create Reusable Utility Libraries
-* Separate tests those have dependencies with others and run conditionally(JUnit an TestNG annotationss will help us )
+* Separate tests those have dependencies with others and run conditionally(JUnit an TestNG annotations will help us )
 * Make test Suite to run on multiple environments(dev,tst,stg,prod)
-
-
 
 
 #### How to Achieve That
