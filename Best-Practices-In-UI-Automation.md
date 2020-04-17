@@ -5,6 +5,7 @@
 * Avoid Repeating Same Steps
 * Generate Unique Data On the Fly
 * Use build tool like Maven/Gradle to build automation code
+* Use Containers (Test Containers)
 
 
 
