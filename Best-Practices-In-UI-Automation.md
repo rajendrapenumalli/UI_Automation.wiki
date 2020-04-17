@@ -7,6 +7,8 @@
 * Use build tool like Maven/Gradle to build automation code
 * Use Containers (Test Containers)
 * Create Reusable Utility Libraries
+* Separate tests those have dependencies with others and run conditionally(JUnit an TestNG annotationss will help us )
+* Make test Suite to run on multiple environments(dev,tst,stg,prod)
 
 
 
