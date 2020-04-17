@@ -1,7 +1,13 @@
 ### Best Practices In UI Automation
 * Leverage API Testing to cut functional testing setup overhead
 * Use Page Object Model
-* Use build tool like maven/Gradle to build automation code
+* Parallel Test Execution
+* Avoid Repeating Same Steps
+* Generate Unique Data On the Fly
+* Use build tool like Maven/Gradle to build automation code
+
+
+
 
 #### How to Achieve That
 * Analyze your applications’ API calls
