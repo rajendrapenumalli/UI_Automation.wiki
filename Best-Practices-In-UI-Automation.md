@@ -6,6 +6,7 @@
 * Generate Unique Data On the Fly
 * Use build tool like Maven/Gradle to build automation code
 * Use Containers (Test Containers)
+* Create Reusable Utility Libraries
 
 
 
