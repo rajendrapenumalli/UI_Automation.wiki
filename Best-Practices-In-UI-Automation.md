@@ -1,5 +1,7 @@
 ### Best Practices In UI Automation
 * Leverage API Testing to cut functional testing setup overhead
+* Use Page Object Model
+
 #### How to Achieve That
 * Analyze your applications’ API calls
 * Reconstruct API call flow using Postman/Soap UI/any other tool
