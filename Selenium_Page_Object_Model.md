@@ -1,3 +1,6 @@
+### Generate Page Object Model (POM) quickly using Page Oject Generator
+* https://www.youtube.com/watch?v=x-vH-QOFOMg
+
 ### Selenium Page Object Model
 * Page Object Model pattern is to separate Locators+Methods and tests
   * basically we will have :
