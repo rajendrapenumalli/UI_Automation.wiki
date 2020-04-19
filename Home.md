@@ -79,3 +79,4 @@
 
 ### Sample Applications for Practice  
 * https://the-internet.herokuapp.com
+* http://elementalselenium.com/tips
