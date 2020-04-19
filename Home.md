@@ -68,7 +68,12 @@
 ### Web Driver waits
   * Implicit
   * Explicit
-### Factors Affecting Test Execution Speed 
+### Factors Affecting Test Execution Speed
+
+
+### Running Selenium Tests in CI
+* Xvfb
+* GhostDriver 
 
 ### References
 * Automatic Driver Manager: Driver Manager: https://github.com/bonigarcia/webdrivermanager
