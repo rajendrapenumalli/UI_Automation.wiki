@@ -77,3 +77,5 @@
 * https://github.com/PranathiB/SeleniumPOP
 * https://github.com/Nordstrom/Selenium-Foundation
 
+### Sample Applications for Practice  
+* https://the-internet.herokuapp.com
