@@ -94,3 +94,7 @@
 * QAtools
 * https://elemental-selenium.dpdcart.com/cart/deliver
 * http://www.open2test.org/
+
+### Books
+1. 
+1. 
