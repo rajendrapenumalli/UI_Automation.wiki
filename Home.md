@@ -82,12 +82,15 @@
 * https://github.com/PranathiB/SeleniumPOP
 * https://github.com/Nordstrom/Selenium-Foundation
 
+
 ### Sample Applications for Practice  
 * https://the-internet.herokuapp.com
 * http://elementalselenium.com/tips
+
 
 ### Learning Resources
 * Dave Haeffner's Selenium Guide Book
 * https://www.qtpselenium.com/selenium-training
 * QAtools
 * https://elemental-selenium.dpdcart.com/cart/deliver
+* http://www.open2test.org/
