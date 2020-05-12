@@ -73,7 +73,9 @@
 
 ### Running Selenium Tests in CI
 * Xvfb
-* GhostDriver 
+* GhostDriver
+* Chrome Headless Mode
+* Mozilla Headless Mode  
 
 ### References
 * Automatic Driver Manager: Driver Manager: https://github.com/bonigarcia/webdrivermanager
