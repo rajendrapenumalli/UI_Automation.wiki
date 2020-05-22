@@ -19,3 +19,4 @@
 
 #### References
 * https://medium.com/@alexsiminiuc/selenium-tests-should-be-100-independent-7cbbed68f2f5
+* https://blog.testproject.io/2020/05/12/make-your-selenium-test-results-live-using-grafana-and-influxdb/#pie-chart
