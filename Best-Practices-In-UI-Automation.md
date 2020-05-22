@@ -17,4 +17,5 @@
 * Reconstruct API call flow using Postman/Soap UI/any other tool
 * Embed into your automation framework
 
-
+#### References
+* https://medium.com/@alexsiminiuc/selenium-tests-should-be-100-independent-7cbbed68f2f5
