@@ -11,6 +11,8 @@
 * Separate tests those have dependencies with others and run conditionally(JUnit an TestNG annotations will help us )
 * Make test Suite to run on multiple environments(dev,tst,stg,prod)
 
+#### Continuous Testing
+![CT](https://github.com/rajendrapenumalli/UI_Automation/blob/master/alon_blog_shiftleftandright%203.png)
 
 #### How to Achieve That
 * Analyze your applications’ API calls
