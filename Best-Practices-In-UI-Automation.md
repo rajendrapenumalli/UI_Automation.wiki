@@ -14,6 +14,9 @@
 #### Continuous Testing
 ![CT](https://github.com/rajendrapenumalli/UI_Automation/blob/master/alon_blog_shiftleftandright%203.png)
 
+Refernce: https://qautomation.blog/2019/08/29/continuous-testing/
+
+
 #### How to Achieve That
 * Analyze your applications’ API calls
 * Reconstruct API call flow using Postman/Soap UI/any other tool
