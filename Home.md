@@ -11,6 +11,9 @@
      *  Page Title
      *  Implicit wait
      *  Explicit Wait
+        *  Check for element availability
+        *  Check for visibility
+        *  Check whether is it enabled?
      *  Child Window/s
      *  WebElements
         *  Popup
