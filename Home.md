@@ -86,6 +86,7 @@
 * Selenium+TestNG+Gradle+IntelliJ: https://youtu.be/dKgmZRSkldw
 * https://github.com/PranathiB/SeleniumPOP
 * https://github.com/Nordstrom/Selenium-Foundation
+* https://developers.perfectomobile.com/display/TT/How+to+call+a+REST+API+command+from+Java
 
 ### Utility for Broken Links
 * https://developers.perfectomobile.com/display/TT/LinksTest+Utility
