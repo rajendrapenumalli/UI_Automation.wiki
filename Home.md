@@ -103,6 +103,7 @@
 * https://elemental-selenium.dpdcart.com/cart/deliver
 * http://www.open2test.org/
 * https://seleniumjava.com/need-help/
+* https://github.com/naveenanimation20/PageObjectModel
 
 ### Books
 1. 
