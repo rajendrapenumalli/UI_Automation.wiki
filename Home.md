@@ -2,7 +2,7 @@
 ### Java IDE 
   * Project Management
   * Productive usage tips
-  * Short Cuts
+  * Shortcuts
 ### Selenium Web Driver Java Doc
   * Class
   * Interface
