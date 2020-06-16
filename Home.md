@@ -102,6 +102,7 @@
 * QAtools
 * https://elemental-selenium.dpdcart.com/cart/deliver
 * http://www.open2test.org/
+* https://seleniumjava.com/need-help/
 
 ### Books
 1. 
