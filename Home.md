@@ -81,6 +81,7 @@
 * Mozilla Headless Mode  
 
 ### References
+* https://letsdoautomate.blogspot.com/2020/05/selenium-cheat-sheet.html
 * Automatic Driver Manager: Driver Manager: https://github.com/bonigarcia/webdrivermanager
 * Selenium+TestNG+Gradle+Eclipse: https://youtu.be/FUlKLuBsQug
 * Selenium+TestNG+Gradle+IntelliJ: https://youtu.be/dKgmZRSkldw
